@@ -19,9 +19,9 @@ If your deviated septum causes fewer symptoms, then you should leave it. But if 
 * A runny nose
 * Allergy complaints
 * Extreme nosebleeds
+
 If your deviated septum affects your breathing while sleeping and causes sleep apnea (stop breathing during sleep), then fixing it is necessary. There are several non-invasive treatment options like nasal steroids or saline sprays, and breathe-right strips. A septoplasty (surgery to straighten the septum) is a good option for you If your symptoms don’t improve. Your doctor will suggest you a rhinoplasty (surgery to reshape the nose) if your deviated septum changes your nose’s look. This treatment will reshape your nose and improve your breathing ability. You can also fix it if you have facial pain. 
 If your deviated septum causes nasal clogging or other symptoms like allergies or sinusitis, you can take medication instead of fixing deviated septum.
 
 ## Conclusion
 Though a deviated septum is common, it can be a serious issue as it can cause breathing problems and severe nosebleeds. If you feel nothing serious and face no problems in your everyday life, you should leave it as it is. But if you have a severe nosebleed, breathing problem through the nasal passage, then it will be good for you to fix your deviated septum. Hope this article will clear the matter about the importance of fixing a deviated septum.
-
