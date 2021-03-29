@@ -44,7 +44,7 @@ The size and weight of the binocular are the key concern while backpacking and h
 For birding, midsize and full-size model binos are more popular. Binoculars with 10x magnification will be helpful to look at a small animal, but for birding, you need an identical pair of bino that provides 8x magnification with the wider field of view. The wider field of view is the key to locating birds. The binocular should have water and fog resistance.
 
 ### Binocular for hunting and whale watching
-According to the [hunting binocular club](http://huntingbinocularclub.com/), for hunting, safaris, and whale watching, you can go for the popular models that have 8-10 magnification power. You can select a midsize with a 32mm objective lens instead of full-size if you need something more compact.
+According to the **[hunting binocular club](http://huntingbinocularclub.com/)**, for hunting, safaris, and whale watching, you can go for the popular models that have 8-10 magnification power. You can select a midsize with a 32mm objective lens instead of full-size if you need something more compact.
 
 ### Binocular for paddling
 You can go with the famous model, which is 8*32. For paddling, you need a lower magnification power, such as 8 or less. Higher magnification like 10x will make the steady view. Waterproof models are best for paddling.
