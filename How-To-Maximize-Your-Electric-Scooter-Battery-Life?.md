@@ -1,5 +1,5 @@
 Electric scooters are a great invention in modern life. People of all ages can use the electric scooter as an alternative to cars, bikes for transportation. Like other vehicles, electric scooters don’t need any fuel, no replacement of parts. It’s effortless to use and can keep it anywhere, no need for extra spaces. That’s why electric scooters are nowadays a supreme choice to take short commutes and travel around the town. 
-People who have an electric scooter need to pay extra attention to proper use and charging the battery correctly. If we don’t know about charging our scooter’s battery, we need to [learn more information](https://www.wheelspick.com/) about this issue. Besides, this article has a bunch of information about how to maximize your electric scooter battery life?
+People who have an electric scooter need to pay extra attention to proper use and charging the battery correctly. If we don’t know about charging our scooter’s battery, we need to [learn more information](https://www.wheelspick.com/best-e-scooter-for-heavy-adults/) about this issue. Besides, this article has a bunch of information about how to maximize your electric scooter battery life?
 
 ## How To Maximize Your Electric Scooter Battery Life?
 
